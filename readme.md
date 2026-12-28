@@ -175,6 +175,7 @@ Tools that sync modeled data from the warehouse back into operational systems.
 
 Tools that check data is correct, complete and on time.
 
+- [Data Reconciliation Checker](https://metricoak.com/tools/data-reconciliation-checker) - Browser-based comparison of two CSV or JSON exports that lists missing rows, changed values and formatting-only differences.
 - [Deequ](https://github.com/awslabs/deequ) - Library for unit-testing data at scale on Apache Spark.
 - [Elementary](https://github.com/elementary-data/elementary) - Native data observability for dbt, with anomaly detection and reports.
 - [Great Expectations](https://github.com/fivetran/great_expectations) - Data validation framework built on declarative expectations.
